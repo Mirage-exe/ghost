@@ -1,26 +1,1421 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b12">
-<meta name="description" content="Ghost — produtos digitais e recursos práticos para transformar conhecimento em ação.">
-<title>Ghost — Conhecimento que move</title>
-<style>
-:root{--bg:#030405;--panel:#090a0c;--line:#ffffff19;--text:#f6f7fb;--muted:#a7adbc;--lime:#c7ff59;--violet:#9c8aff;--max:1160px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;letter-spacing:-.07em}.mark{width:35px;height:35px;display:grid;place-items:center;background:var(--lime);color:#10140a;border-radius:11px;font-size:18px}.links{display:flex;gap:30px;color:#c2c6d1;font-size:14px}.pill,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:12px 19px;background:var(--lime);color:#10140a;font-weight:750;transition:.2s}.pill:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 32px #c7ff5933}.hero{position:relative;overflow:hidden;padding:88px 0 78px}.hero:before{content:"";position:absolute;right:-100px;top:0;width:560px;height:560px;border-radius:50%;background:#6655ff12;filter:blur(110px)}.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center;position:relative}.eyebrow,.kicker{font-size:12px;color:var(--lime);letter-spacing:.16em;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin:0 10px 1px 0;box-shadow:0 0 14px var(--lime)}h1{font-size:clamp(48px,6.3vw,78px);line-height:1.01;letter-spacing:-.065em;margin:20px 0}.accent{color:var(--lime)}.lead{max-width:550px;color:var(--muted);font-size:18px;margin:0 0 29px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.outline{background:transparent;border:1px solid #ffffff35;color:#fff}.proof{display:flex;gap:20px;flex-wrap:wrap;margin-top:32px;color:#b4bac8;font-size:12px}.visual{min-height:420px;position:relative;display:grid;place-items:center}.orb{width:min(375px,90%);aspect-ratio:1;border-radius:44% 56% 57% 43%;display:grid;place-items:center;transform:rotate(-8deg);background:radial-gradient(circle at 34% 28%,#17191e,#08090b 48%,#030405 75%);border:1px solid #ffffff1e;box-shadow:inset 0 0 70px #9c8aff12,0 35px 100px #000c}.ghost{font-size:155px;letter-spacing:-.14em;font-weight:900;color:#eef0f6;text-shadow:0 0 42px #9c8aff66;transform:rotate(8deg)}.float{position:absolute;padding:13px 17px;border-radius:15px;border:1px solid var(--line);background:#0d0e11;box-shadow:0 18px 55px #000b}.float b{display:block;font-size:13px}.float small{color:var(--muted)}.f1{right:0;top:32px}.f2{left:0;bottom:30px}.spark{color:var(--lime);margin-right:7px}.ribbon{padding:19px 0;border-block:1px solid var(--line);text-align:center;text-transform:uppercase;letter-spacing:.14em;color:#9299a9;font-size:11px}.ribbon b{margin:0 24px;color:#e0e3eb;letter-spacing:.04em;font-size:13px}section.content{padding:88px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.kicker{color:var(--violet)}h2{font-size:clamp(34px,4vw,48px);line-height:1.08;letter-spacing:-.055em;margin:9px 0}.head p{max-width:390px;color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:21px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,#0c0d10,#060708);min-height:326px;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-5px);border-color:#c7ff5966}.cover{height:140px;border-radius:15px;margin-bottom:18px;padding:16px;display:flex;align-items:end;position:relative;overflow:hidden}.cover:after{content:"";position:absolute;right:-20px;top:-60px;width:170px;height:170px;border-radius:50%;background:#ffffff20}.cover span{position:relative;z-index:1;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.violet{background:linear-gradient(135deg,#272052,#8a72ff)}.mint{background:linear-gradient(135deg,#123b3d,#55cfa7)}.amber{background:linear-gradient(135deg,#492d17,#e3a24f)}.tag{color:var(--lime);font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.card h3{margin:6px 0;font-size:20px;letter-spacing:-.03em}.card p{margin:0 0 17px;color:var(--muted);font-size:13px}.cardfoot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#d1d5df}.arrow{border:1px solid var(--line);width:35px;height:35px;display:grid;place-items:center;border-radius:50%;color:var(--lime)}.note{font-size:11px;color:#858c9b;margin-top:14px}.about{background:linear-gradient(180deg,transparent,#090a0c 20%,#090a0c 80%,transparent)}.aboutgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.about p{color:var(--muted);max-width:460px}.features{display:grid;grid-template-columns:1fr 1fr;gap:13px}.feature{border:1px solid var(--line);background:#0d0e11;border-radius:16px;padding:19px}.feature i{color:var(--lime);font-size:21px;font-style:normal}.feature b{display:block;font-size:14px;margin:7px 0 3px}.feature span{color:var(--muted);font-size:12px}.banner{padding:10px 0 90px}.bannerbox{padding:40px 44px;border-radius:24px;background:linear-gradient(110deg,#c7ff59,#a8df49);color:#12160c;display:flex;align-items:center;justify-content:space-between;gap:24px}.bannerbox h2{margin:0;max-width:600px}.bannerbox p{margin:5px 0 0;color:#344020}.bannerbox .btn{background:#11150b;color:#efffd2;white-space:nowrap}footer{border-top:1px solid var(--line);padding:40px 0 25px;color:var(--muted)}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:45px;padding-bottom:27px}.footbrand p{font-size:13px;max-width:350px}.footcol b{display:block;color:white;font-size:13px;margin-bottom:10px}.footcol a,.footcol span{display:block;font-size:12px;margin:6px 0}.bottom{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;gap:20px;font-size:10px}.placeholder{color:var(--lime)}.menu{display:none}
-@media(max-width:800px){.links{display:none}.pill{display:none}.menu{display:block;color:#fff;border:0;background:none;font-size:23px}.grid,.aboutgrid{grid-template-columns:1fr;gap:15px}.hero{padding:65px 0 55px}.visual{min-height:340px}.orb{width:300px}.ghost{font-size:120px}.head{display:block}.head p{margin-top:10px}.cards{grid-template-columns:1fr 1fr}.footgrid{grid-template-columns:1fr 1fr}.footbrand{grid-column:1/-1}.bannerbox{display:block;padding:32px}.bannerbox .btn{margin-top:18px}}
-@media(max-width:520px){.wrap{width:calc(100% - 30px)}h1{font-size:48px}.lead{font-size:16px}.visual{min-height:295px}.orb{width:250px}.ghost{font-size:98px}.float{padding:10px 12px}.f1{top:4px;right:0}.f2{bottom:3px}.cards,.features,.footgrid{grid-template-columns:1fr}.footbrand{grid-column:auto}.bottom{display:block}.bottom span{display:block;margin-top:8px}.ribbon b{margin:0 9px;font-size:11px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="description" content="MindfulLoop Studio by Ghost Solutions builds calm, browser-based mindfulness, guided journaling, and audio reflection web applications for iOS, Android, and desktop." />
+  <meta property="og:title" content="MindfulLoop Studio by Ghost Solutions — Digital Mindfulness & Focus Web Applications" />
+  <meta property="og:description" content="Explore Daily Insight App, DeepNote App, The Card App, and Personal Growth Audio Library from MindfulLoop Studio by Ghost Solutions." />
+  <title>MindfulLoop Studio by Ghost Solutions — Digital Mindfulness &amp; Focus Web Apps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #FFFFFF;
+      --surface-muted: #F8FAFC;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --accent: #1E40AF;
+      --accent-soft: #EFF6FF;
+    }
+    html { scroll-behavior: smooth; background-color: var(--bg); }
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* TOP BAR CONTRACT (3 ZONES) */
+    .topbar {
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 15px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    .brand-wordmark {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .nav-links a {
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 18px;
+      background-color: var(--text);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: opacity 0.15s ease;
+    }
+    .nav-cta:hover { opacity: 0.9; }
+
+    /* HERO */
+    .hero {
+      padding: 64px 0 72px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-kicker {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.15rem, 4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      margin-bottom: 18px;
+      text-wrap: balance;
+    }
+    .hero-desc {
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--text-muted);
+      max-width: 54ch;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 24px;
+      background-color: var(--text);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 600;
+      border-radius: 9px;
+      white-space: nowrap;
+      cursor: pointer;
+      border: 0;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-primary:focus-visible,
+    .btn-link:focus-visible,
+    .faq-trigger:focus-visible,
+    .app-seg-btn:focus-visible,
+    .suite-tab:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .btn-full { width: 100%; }
+    .btn-link {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      padding: 10px 4px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      white-space: nowrap;
+    }
+    .hero-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    /* INTERACTIVE SUITE PHONE PREVIEW */
+    .phone-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .suite-switcher {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
+      background-color: #F1F5F9;
+      padding: 4px;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 344px;
+      border: 1px solid var(--border);
+    }
+    .suite-tab {
+      border: 0;
+      background: transparent;
+      padding: 7px 6px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .suite-tab.active {
+      background-color: #FFFFFF;
+      color: var(--text);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+    .phone-frame {
+      width: 100%;
+      max-width: 344px;
+      background-color: #0F172A;
+      border-radius: 36px;
+      padding: 12px;
+      box-shadow: 0 24px 56px rgba(15, 23, 42, 0.15);
+      border: 1px solid #1E293B;
+      position: relative;
+    }
+    .phone-notch {
+      width: 96px;
+      height: 18px;
+      background-color: #0F172A;
+      border-radius: 0 0 12px 12px;
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+    }
+    .phone-screen {
+      background-color: #FFFFFF;
+      border-radius: 26px;
+      padding: 14px 16px 20px;
+      min-height: 400px;
+      display: flex;
+      flex-direction: column;
+    }
+    .app-statusbar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 18px;
+      font-variant-numeric: tabular-nums;
+    }
+    .app-header-row {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 16px;
+    }
+    .app-badge-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .app-screen-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.2;
+    }
+    .app-screen-sub {
+      font-size: 12px;
+      color: #64748B;
+    }
+    .app-card-inner {
+      background-color: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .app-mini-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .app-mini-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #0F172A;
+      margin-bottom: 6px;
+    }
+    .app-mini-copy {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #475569;
+    }
+    .app-player-mini {
+      margin-top: 12px;
+      background-color: #0F172A;
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .app-play-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 0;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .app-player-meta { flex: 1; }
+    .app-player-name { font-size: 11.5px; font-weight: 600; margin-bottom: 6px; }
+    .app-progress-track {
+      height: 4px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .app-progress-fill {
+      width: 28%;
+      height: 100%;
+      background-color: #FFFFFF;
+      transition: width 0.25s ease;
+    }
+    .app-check-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 0;
+      border-bottom: 1px solid #E2E8F0;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #0F172A;
+      cursor: pointer;
+    }
+    .app-check-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .app-checkbox {
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      border: 1.5px solid #94A3B8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+    .app-checkbox.checked {
+      background-color: #1E40AF;
+      border-color: #1E40AF;
+      color: #FFFFFF;
+    }
+    .card-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .mini-deck-card {
+      background-color: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 11px;
+      padding: 15px 6px;
+      text-align: center;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      color: #475569;
+    }
+    .mini-deck-card span { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .mini-deck-card strong { font-size: 12.5px; color: #0F172A; }
+    .mini-deck-card.active {
+      background-color: #F5F3FF;
+      border-color: #6D28D9;
+      color: #6D28D9;
+    }
+    .audio-track-btn {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      background-color: #F8FAFC;
+      font-size: 12px;
+      font-weight: 600;
+      color: #0F172A;
+      margin-bottom: 8px;
+      cursor: pointer;
+      text-align: left;
+      font-variant-numeric: tabular-nums;
+    }
+    .audio-track-btn.active {
+      background-color: #F0FDFA;
+      border-color: #0F766E;
+      color: #0F766E;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-muted {
+      background-color: var(--surface-muted);
+    }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+    .section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+    .section-sub {
+      font-size: 15.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* 4-APP CATALOG GRID */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    .app-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+    }
+    .app-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .app-card-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+      letter-spacing: -0.015em;
+    }
+    .app-card-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .app-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .app-price {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.025em;
+      font-variant-numeric: tabular-nums;
+    }
+    .app-price-suffix {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .app-billing-line {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    .app-highlights {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .app-highlights li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .check-mark { font-weight: 700; flex-shrink: 0; }
+
+    /* CAPABILITIES GRID */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .feat-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+    }
+    .feat-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+    .feat-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .feat-desc {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    /* COMPANY & BILLING SPECS SPLIT */
+    .pricing-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .specs-panel {
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .specs-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .spec-row:last-child { border-bottom: 0; }
+    .spec-label { color: var(--text-muted); }
+    .spec-value { color: var(--text); font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+    .billing-note {
+      margin-top: 18px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* CONTACT FORM PANEL */
+    .contact-panel {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .form-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+    .form-input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--text);
+      background-color: #FFFFFF;
+    }
+    .form-input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      border-color: var(--accent);
+    }
+    .form-error {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      background-color: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .form-success {
+      display: none;
+      padding: 18px;
+      background-color: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      border-radius: 10px;
+      color: #14532D;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      border-top: 1px solid var(--border);
+    }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .faq-icon { font-size: 20px; font-weight: 500; color: var(--accent); flex-shrink: 0; }
+    .faq-panel { padding-bottom: 20px; font-size: 14.5px; color: var(--text-muted); line-height: 1.65; }
+
+    /* FOOTER */
+    .footer { padding: 36px 0 44px; }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .footer-links button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .footer-links button:hover { color: var(--text); }
+    .footer-bottom {
+      padding-top: 18px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      max-width: 520px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .modal-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .modal-close {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      font-size: 18px;
+      color: var(--text);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-body { font-size: 14.5px; color: var(--text-muted); line-height: 1.65; }
+    .modal-body p + p { margin-top: 12px; }
+    .modal-summary-box {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 14px 0;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 48px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .catalog-grid, .feat-grid, .pricing-split { grid-template-columns: 1fr; }
+      .section { padding: 48px 0; }
+    }
+  </style>
 </head>
 <body>
-<header class="wrap nav"><a class="brand" href="#inicio"><span class="mark">G</span>ghost<span class="accent">.</span></a><nav class="links"><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav><a class="pill" href="#produtos">Explorar produtos ↗</a><button class="menu" aria-label="Abrir navegação" onclick="document.querySelector('.links').classList.toggle('show')">☰</button></header>
-<main><section class="hero" id="inicio"><div class="wrap grid"><div><div class="eyebrow">Produtos digitais e cursos online</div><h1>Ideias que viram <span class="accent">movimento.</span></h1><p class="lead">A Ghost vende cursos online, guias e produtos digitais para ajudar você a aprender, organizar seus planos e transformar intenção em ação — no seu ritmo e de onde estiver.</p><div class="actions"><a class="btn" href="#produtos">Conheça os produtos →</a><a class="btn outline" href="#sobre">Descubra a Ghost</a></div><div class="proof"><span>✦ Cursos online</span><span>✦ Produtos digitais</span><span>✦ Suporte ao cliente</span></div></div><div class="visual"><div class="orb"><div class="ghost">G.</div></div><div class="float f1"><b><span class="spark">✦</span>Aprenda no seu ritmo</b><small>Cursos e conteúdos digitais</small></div><div class="float f2"><b>Do primeiro passo ao próximo</b><small>Recursos para colocar ideias em prática</small></div></div></div></section>
-<div class="ribbon">Um novo jeito de aprender <b>FOCO</b><b>CLAREZA</b><b>EVOLUÇÃO</b></div>
-<section class="content" id="produtos"><div class="wrap"><div class="head"><div><div class="kicker">Loja de cursos e produtos digitais</div><h2>Escolha seu próximo passo.</h2></div><p>Cursos online, guias e materiais digitais para apoiar sua jornada com conteúdo prático e acessível.</p></div><div class="cards">
-<article class="card"><div class="cover violet"><span>Guia digital · conteúdo prático</span></div><div class="tag">Mais procurado</div><h3>Clareza em Ação</h3><p>Um guia para organizar prioridades, definir metas possíveis e avançar com mais intenção.</p><div class="cardfoot"><span>Formato digital · acesso online</span><a class="arrow" href="#contato" aria-label="Saiba mais">↗</a></div></article>
-<article class="card"><div class="cover mint"><span>Kit de ferramentas</span></div><div class="tag">Prático e flexível</div><h3>Rotina Leve</h3><p>Modelos e exercícios para estruturar sua semana, proteger seu foco e abrir espaço para o que importa.</p><div class="cardfoot"><span>Formato digital · acesso online</span><a class="arrow" href="#contato" aria-label="Saiba mais">↗</a></div></article>
-<article class="card"><div class="cover amber"><span>Mini curso · online</span></div><div class="tag">Aprenda fazendo</div><h3>Ideia em Projeto</h3><p>Uma jornada guiada para tirar uma ideia do papel e transformar os próximos passos em um plano claro.</p><div class="cardfoot"><span>Formato digital · acesso online</span><a class="arrow" href="#contato" aria-label="Saiba mais">↗</a></div></article>
-</div><p class="note">Substitua os exemplos pelos produtos reais e informe preço, conteúdo, formato, condições e prazo de acesso antes de publicar a oferta.</p></div></section>
-<section class="content about" id="sobre"><div class="wrap aboutgrid"><div><div class="kicker">Sobre a Ghost</div><h2>Menos ruído.<br>Mais direção.</h2><p>A Ghost vende cursos online e produtos digitais para tornar o conhecimento mais simples de acessar e colocar em prática. Reunimos conteúdos e ferramentas com uma experiência clara, segura e acolhedora.</p><a class="btn outline" href="#contato">Fale com a equipe →</a></div><div class="features"><div class="feature"><i>✦</i><b>Cursos online</b><span>Aulas digitais para estudar no seu ritmo.</span></div><div class="feature"><i>⌁</i><b>Produtos digitais</b><span>Guias, materiais e recursos para aplicação.</span></div><div class="feature"><i>◎</i><b>Compra transparente</b><span>Informações claras sobre produto, preço e acesso.</span></div><div class="feature"><i>↗</i><b>Suporte próximo</b><span>Atendimento para dúvidas e questões de acesso.</span></div></div></div></section>
-<section class="banner"><div class="wrap bannerbox"><div><h2>Seu próximo passo começa com uma boa ideia.</h2><p>Explore os materiais Ghost e encontre o que faz sentido para você.</p></div><a class="btn" href="#produtos">Ver produtos →</a></div></section></main>
-<footer id="contato"><div class="wrap"><div class="footgrid"><div class="footbrand"><a class="brand" href="#inicio"><span class="mark">G</span>ghost<span class="accent">.</span></a><p>Produtos digitais para aprender, criar e avançar. Atendimento em português, do primeiro acesso às dúvidas sobre sua compra.</p></div><div class="footcol"><b>Informações</b><a href="#termos">Termos de uso</a><a href="#privacidade">Política de privacidade</a><a href="#reembolso">Trocas e reembolsos</a></div></div><div class="bottom"><div>© <span id="ano"></span> Ghost. Todos os direitos reservados.</div><span>Av. Antônio Coelho de Carvalho - Central, Macapá - AP, 68900-015</span></div></div></footer>
-<style>@media(max-width:800px){.links.show{display:flex;position:absolute;z-index:4;top:68px;left:15px;right:15px;padding:18px;background:#171c29;border:1px solid var(--line);border-radius:15px;flex-direction:column;gap:12px}}</style><script>document.getElementById('ano').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('show')))</script>
-</body></html>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-wordmark">MindfulLoop Studio</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#apps">Apps</a>
+        <a href="#platform">Platform</a>
+        <a href="#billing">Billing</a>
+        <a href="#support">Support</a>
+      </nav>
+      <a href="#apps" class="nav-cta">Explore Apps</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker">MindfulLoop Studio · by Ghost Solutions</p>
+            <h1 class="hero-title">Calm, practical web apps for daily focus and reflection.</h1>
+            <p class="hero-desc">
+              MindfulLoop Studio, operated by Ghost Solutions, builds lightweight, browser-based mindfulness, guided journaling, and audio reflection applications accessible across iOS, Android, and desktop.
+            </p>
+            <div class="hero-actions">
+              <a href="#apps" class="btn-primary">Browse 4 Apps</a>
+              <a href="#support" class="btn-link">Customer support</a>
+            </div>
+            <div class="hero-meta">
+              <span>4 Installable Web Apps (PWA)</span>
+              <span aria-hidden="true">·</span>
+              <span>iOS, Android &amp; Desktop</span>
+              <span aria-hidden="true">·</span>
+              <span>Instant Email Delivery</span>
+            </div>
+          </div>
+
+          <div class="phone-wrap">
+            <div class="suite-switcher" role="tablist" aria-label="Switch interactive app preview">
+              <button type="button" class="suite-tab active" onclick="selectShowcaseApp(this, 'daily')">Insight</button>
+              <button type="button" class="suite-tab" onclick="selectShowcaseApp(this, 'deepnote')">DeepNote</button>
+              <button type="button" class="suite-tab" onclick="selectShowcaseApp(this, 'card')">Cards</button>
+              <button type="button" class="suite-tab" onclick="selectShowcaseApp(this, 'audio')">Audio</button>
+            </div>
+
+            <div class="phone-frame" aria-label="MindfulLoop Studio interactive app showcase">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="app-statusbar"><span>9:41</span><span>5G</span></div>
+
+                <!-- 1. DAILY INSIGHT -->
+                <div id="showcase-daily" class="showcase-panel">
+                  <div class="app-header-row">
+                    <div class="app-badge-icon" style="background:#FBF7F0;border-color:#E7D8BE;color:#9A6B2F;">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <div>
+                      <div class="app-screen-title">Daily Insight App</div>
+                      <div class="app-screen-sub">Morning Focus · $27.00 One-time</div>
+                    </div>
+                  </div>
+                  <div class="app-card-inner">
+                    <div class="app-mini-kicker" style="color:#9A6B2F;">TODAY'S READING · 4 MIN</div>
+                    <div class="app-mini-heading">Quiet Attention Before Action</div>
+                    <p class="app-mini-copy">Pause for three steady breaths before checking messages. Clarity begins when your attention is intentional rather than reactive.</p>
+                  </div>
+                  <div class="app-player-mini">
+                    <button type="button" class="app-play-btn" id="studio-daily-btn" onclick="toggleStudioDailyAudio()">&#9654;</button>
+                    <div class="app-player-meta">
+                      <div class="app-player-name" id="studio-daily-label">Play Guided Audio (04:30)</div>
+                      <div class="app-progress-track"><div class="app-progress-fill" id="studio-daily-progress"></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. DEEPNOTE -->
+                <div id="showcase-deepnote" class="showcase-panel" style="display:none;">
+                  <div class="app-header-row">
+                    <div class="app-badge-icon" style="background:#EFF6FF;border-color:#BFDBFE;color:#1E40AF;">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                    </div>
+                    <div>
+                      <div class="app-screen-title">DeepNote App</div>
+                      <div class="app-screen-sub">7-Day Workspace · $67.00 One-time</div>
+                    </div>
+                  </div>
+                  <div class="app-card-inner">
+                    <div class="app-mini-kicker" style="color:#1E40AF;">DAY 1 CHECKLIST</div>
+                    <div class="app-check-row" onclick="toggleStudioCheck(this)">
+                      <span class="app-checkbox checked">&#10003;</span>
+                      <span>Morning Intention Logged</span>
+                    </div>
+                    <div class="app-check-row" onclick="toggleStudioCheck(this)">
+                      <span class="app-checkbox checked">&#10003;</span>
+                      <span>Top 3 Daily Priorities Set</span>
+                    </div>
+                    <div class="app-check-row" onclick="toggleStudioCheck(this)">
+                      <span class="app-checkbox"></span>
+                      <span>Evening Reflection Note</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. THE CARD APP -->
+                <div id="showcase-card" class="showcase-panel" style="display:none;">
+                  <div class="app-header-row">
+                    <div class="app-badge-icon" style="background:#F5F3FF;border-color:#DDD6FE;color:#6D28D9;">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="12" height="16" rx="2"/><path d="M9 4V2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2"/></svg>
+                    </div>
+                    <div>
+                      <div class="app-screen-title">The Card App</div>
+                      <div class="app-screen-sub">Daily Draw · $54.00/mo</div>
+                    </div>
+                  </div>
+                  <div class="card-trio">
+                    <button type="button" class="mini-deck-card active" onclick="selectStudioCard(this, 'Card 1 · Morning Focus', 'What single meaningful task deserves my undivided calm attention first today?')">
+                      <span>01</span>
+                      <strong>Focus</strong>
+                    </button>
+                    <button type="button" class="mini-deck-card" onclick="selectStudioCard(this, 'Card 2 · Perspective', 'Where am I rushing out of habit instead of moving with clear intention?')">
+                      <span>02</span>
+                      <strong>Shift</strong>
+                    </button>
+                    <button type="button" class="mini-deck-card" onclick="selectStudioCard(this, 'Card 3 · Evening Action', 'What small win can I finish before 6 PM that leaves me peaceful tonight?')">
+                      <span>03</span>
+                      <strong>Action</strong>
+                    </button>
+                  </div>
+                  <div class="app-card-inner" style="margin-top:12px;">
+                    <div class="app-mini-kicker" style="color:#6D28D9;" id="studio-card-title">Card 1 · Morning Focus</div>
+                    <p class="app-mini-copy" id="studio-card-prompt">What single meaningful task deserves my undivided calm attention first today?</p>
+                  </div>
+                </div>
+
+                <!-- 4. PERSONAL GROWTH AUDIO LIBRARY -->
+                <div id="showcase-audio" class="showcase-panel" style="display:none;">
+                  <div class="app-header-row">
+                    <div class="app-badge-icon" style="background:#F0FDFA;border-color:#99F6E4;color:#0F766E;">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                    </div>
+                    <div>
+                      <div class="app-screen-title">Audio Library</div>
+                      <div class="app-screen-sub">Full Suite · $94.00 One-time</div>
+                    </div>
+                  </div>
+                  <button type="button" class="audio-track-btn active" onclick="selectAudioTrack(this, '01. Morning Clarity Session (09:20)')">
+                    <span>01. Morning Clarity</span><span>09:20</span>
+                  </button>
+                  <button type="button" class="audio-track-btn" onclick="selectAudioTrack(this, '02. Deep Work Soundscape (18:00)')">
+                    <span>02. Deep Work Focus</span><span>18:00</span>
+                  </button>
+                  <button type="button" class="audio-track-btn" onclick="selectAudioTrack(this, '03. Evening Decompression (12:40)')">
+                    <span>03. Evening Reset</span><span>12:40</span>
+                  </button>
+                  <div class="app-player-mini">
+                    <button type="button" class="app-play-btn" id="studio-lib-btn" onclick="toggleStudioLibAudio()">&#9654;</button>
+                    <div class="app-player-meta">
+                      <div class="app-player-name" id="studio-lib-label">01. Morning Clarity Session (09:20)</div>
+                      <div class="app-progress-track"><div class="app-progress-fill" id="studio-lib-progress"></div></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">MindfulLoop Studio App Catalog</h2>
+          <p class="section-sub">
+            Four focused digital software products with transparent licensing, instant electronic delivery, and dedicated email support.
+          </p>
+        </div>
+        <div class="catalog-grid">
+
+          <article class="app-card" id="app-daily">
+            <div>
+              <div class="app-meta-line">
+                <span style="color:#9A6B2F;font-weight:700;">Mindfulness Audio &amp; Reading</span>
+                <span aria-hidden="true">·</span>
+                <span>One-time license</span>
+              </div>
+              <h3 class="app-card-title">Daily Insight App</h3>
+              <p class="app-card-desc">A calm 5-minute daily web and mobile app combining concise morning readings with an integrated focus audio player.</p>
+              <div class="app-price-row">
+                <span class="app-price">$27.00</span>
+                <span class="app-price-suffix">USD</span>
+              </div>
+              <p class="app-billing-line">Single one-time payment · Lifetime app access</p>
+              <ul class="app-highlights">
+                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Daily curated 3-to-5 minute focus readings</span></li>
+                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Built-in calm breathing and ambient audio player</span></li>
+                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>iOS and Android home-screen PWA installation</span></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/28E9ASaDvfbneEneWD7wA00" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get Daily Insight App — $27</a>
+          </article>
+
+          <article class="app-card" id="app-deepnote">
+            <div>
+              <div class="app-meta-line">
+                <span style="color:#1E40AF;font-weight:700;">Guided Journaling Workspace</span>
+                <span aria-hidden="true">·</span>
+                <span>One-time license</span>
+              </div>
+              <h3 class="app-card-title">DeepNote App</h3>
+              <p class="app-card-desc">Structured 7-day reflection workspace featuring guided morning check-ins, priority blocks, and distraction-free soundscapes.</p>
+              <div class="app-price-row">
+                <span class="app-price">$67.00</span>
+                <span class="app-price-suffix">USD</span>
+              </div>
+              <p class="app-billing-line">Single one-time payment · Zero recurring fees</p>
+              <ul class="app-highlights">
+                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>7-day structured morning and evening prompts</span></li>
+                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Interactive priority checklist and quick-entry journal</span></li>
+                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Downloadable companion reflection worksheets</span></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/5kQ9AS8vn5AN53N15N7wA03" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get DeepNote App — $67</a>
+          </article>
+
+          <article class="app-card" id="app-card">
+            <div>
+              <div class="app-meta-line">
+                <span style="color:#6D28D9;font-weight:700;">Daily 3-Card Reflection App</span>
+                <span aria-hidden="true">·</span>
+                <span>Monthly subscription</span>
+              </div>
+              <h3 class="app-card-title">The Card App</h3>
+              <p class="app-card-desc">Private subscription web app delivering three interactive daily prompt cards for focus, perspective, and evening clarity.</p>
+              <div class="app-price-row">
+                <span class="app-price">$54.00</span>
+                <span class="app-price-suffix">USD / month</span>
+              </div>
+              <p class="app-billing-line">Automatically renews monthly · Cancel anytime</p>
+              <ul class="app-highlights">
+                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Daily 3-card interactive Focus, Shift &amp; Action draw</span></li>
+                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>New themed mindfulness prompt decks added monthly</span></li>
+                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Cancel anytime in 1 click or via support email</span></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/bJe28q6nfaV79k329R7wA02" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Start The Card App — $54/mo</a>
+          </article>
+
+          <article class="app-card" id="app-audio">
+            <div>
+              <div class="app-meta-line">
+                <span style="color:#0F766E;font-weight:700;">Audio Suite &amp; Future Updates</span>
+                <span aria-hidden="true">·</span>
+                <span>One-time license</span>
+              </div>
+              <h3 class="app-card-title">Personal Growth Audio Library</h3>
+              <p class="app-card-desc">Complete digital audio collection featuring guided focus tracks, structured habit routines, and automatic future audio releases.</p>
+              <div class="app-price-row">
+                <span class="app-price">$94.00</span>
+                <span class="app-price-suffix">USD</span>
+              </div>
+              <p class="app-billing-line">Single one-time payment · Lifetime library updates</p>
+              <ul class="app-highlights">
+                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Full cross-device audio library streaming portal</span></li>
+                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Every future audio module added at zero extra cost</span></li>
+                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Instant electronic login delivered by email</span></li>
+              </ul>
+            </div>
+            <a href="https://buy.stripe.com/28E28qbHz2oBcwf9Cj7wA04" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get Audio Library — $94</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="platform">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">How Our Software Ecosystem Works</h2>
+          <p class="section-sub">
+            Every application published by MindfulLoop Studio runs directly in modern web browsers and supports home-screen installation without app-store delays.
+          </p>
+        </div>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-num">01.</div>
+            <h3 class="feat-title">Instant Electronic Fulfillment</h3>
+            <p class="feat-desc">
+              As soon as checkout completes, your portal login link and access credentials are dispatched automatically to the email address used at purchase.
+            </p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-num">02.</div>
+            <h3 class="feat-title">Installable Web &amp; Mobile Apps (PWA)</h3>
+            <p class="feat-desc">
+              Use any app on desktop or tap "Add to Home Screen" in Safari (iOS) or Chrome (Android) for a fast, full-screen mobile experience.
+            </p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-num">03.</div>
+            <h3 class="feat-title">Clear One-Time vs. Subscription Billing</h3>
+            <p class="feat-desc">
+              Daily Insight ($27), DeepNote ($67), and Personal Growth Audio Library ($94) are single one-time purchases. The Card App ($54/mo) is billed monthly and can be canceled anytime.
+            </p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-num">04.</div>
+            <h3 class="feat-title">100% Digital Software Products</h3>
+            <p class="feat-desc">
+              No physical cards, printed notebooks, or hardware parcels are shipped. All content, audio players, and interactive checklists live securely inside your member portal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="billing">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Publisher Information &amp; Customer Support</h2>
+          <p class="section-sub">
+            Transparent business policies, software delivery specifications, and direct customer support from MindfulLoop Studio.
+          </p>
+        </div>
+        <div class="pricing-split">
+          <div class="specs-panel">
+            <div>
+              <h3 class="specs-heading">Software &amp; Compliance Summary</h3>
+              <div class="spec-row">
+                <span class="spec-label">Publisher Brand</span>
+                <span class="spec-value">MindfulLoop Studio</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Operating Company</span>
+                <span class="spec-value">Ghost Solutions</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Product Category</span>
+                <span class="spec-value">Digital Web &amp; Mobile Apps (PWA)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Fulfillment Method</span>
+                <span class="spec-value">Instant Electronic Login</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Refund Guarantee</span>
+                <span class="spec-value">30-Day Satisfaction Policy</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Subscription Cancellation</span>
+                <span class="spec-value">Anytime · Zero Penalties</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Support Email</span>
+                <span class="spec-value">support.prosperitycode@gmail.com</span>
+              </div>
+            </div>
+            <p class="billing-note">
+              <strong>Billing Notice:</strong> All transactions are processed securely through Stripe. For invoice copies, subscription cancellations, or 30-day refund requests, write to <a href="mailto:support.prosperitycode@gmail.com" style="color:var(--accent);font-weight:600;text-decoration:underline;">support.prosperitycode@gmail.com</a>.
+            </p>
+          </div>
+
+          <div class="contact-panel" id="support">
+            <div>
+              <h3 class="specs-heading">Contact MindfulLoop Studio</h3>
+              <p style="font-size:14px;color:var(--text-muted);">
+                Need help logging into an app, canceling a monthly plan, or requesting a refund? Send us a message and our support team will reply within 1 business day.
+              </p>
+
+              <form id="studio-contact-form" class="form-grid" onsubmit="submitContactForm(event)" novalidate>
+                <div class="form-field">
+                  <label for="contact-name">Full Name</label>
+                  <input id="contact-name" type="text" class="form-input" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Purchase Email</label>
+                  <input id="contact-email" type="email" class="form-input" placeholder="you@example.com" required />
+                </div>
+                <div class="form-field">
+                  <label for="contact-topic">Request Type</label>
+                  <select id="contact-topic" class="form-input">
+                    <option value="App Access & Login">App Access &amp; Login</option>
+                    <option value="Billing & Cancellation">Billing &amp; Cancellation</option>
+                    <option value="30-Day Refund Request">30-Day Refund Request</option>
+                    <option value="Product Question">Product Question</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" rows="3" class="form-input" placeholder="How can we help?" required></textarea>
+                </div>
+                <div id="contact-error" class="form-error" role="alert"></div>
+                <button type="submit" class="btn-primary btn-full">Prepare Support Request</button>
+              </form>
+
+              <div id="contact-success" class="form-success" role="status">
+                <p><strong>Support ticket prepared.</strong></p>
+                <p style="margin-top:6px;">Click below to open your email client directly addressed to <strong>support.prosperitycode@gmail.com</strong> with your details pre-filled:</p>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+                  <a id="contact-mailto-link" href="mailto:support.prosperitycode@gmail.com" class="btn-primary">Open Email Client</a>
+                  <button type="button" class="btn-link" onclick="resetContactForm()">Send another message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-sub">Clear answers about MindfulLoop Studio applications, billing terms, and technical support.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" onclick="toggleFaq(this)">
+              <span>What does MindfulLoop Studio by Ghost Solutions publish?</span>
+              <span class="faq-icon" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-panel" style="display:block;">
+              <p>MindfulLoop Studio, operated by Ghost Solutions, publishes digital mindfulness, guided journaling, daily reflection card, and audio focus web applications—including Daily Insight App ($27), DeepNote App ($67), The Card App ($54/mo), and Personal Growth Audio Library ($94).</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+              <span>How are apps delivered after payment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" style="display:none;">
+              <p>All products are 100% digital software delivered electronically. Immediately after checkout, you receive an email containing your portal login URL and credentials to open the app on mobile or desktop.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+              <span>Which products are one-time payments and which is a subscription?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" style="display:none;">
+              <p>Daily Insight App ($27.00), DeepNote App ($67.00), and Personal Growth Audio Library ($94.00) are single one-time purchases with no recurring charges. The Card App ($54.00/month) is a recurring monthly membership that renews until canceled.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+              <span>How do refunds and subscription cancellations work?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" style="display:none;">
+              <p>Every software purchase is backed by a 30-day satisfaction refund guarantee, and monthly subscriptions can be canceled anytime with zero penalties. Email support.prosperitycode@gmail.com with your purchase email for prompt assistance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="brand-wordmark">MindfulLoop Studio <span style="font-weight:500;color:var(--text-muted);font-size:14px;">by Ghost Solutions</span></span>
+        <div class="footer-links">
+          <button type="button" onclick="openLegalModal('terms')">Terms of Service</button>
+          <button type="button" onclick="openLegalModal('privacy')">Privacy Policy</button>
+          <button type="button" onclick="openLegalModal('refund')">Refund &amp; Cancellation Policy</button>
+          <a href="mailto:support.prosperitycode@gmail.com">Support</a>
+        </div>
+      </div>
+      <p class="footer-bottom">
+        &copy; 2026 MindfulLoop Studio by Ghost Solutions. Digital web &amp; mobile application software. Customer support: support.prosperitycode@gmail.com.
+      </p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="if(event.target===this) closeModal()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modal-title">Details</h3>
+        <button type="button" class="modal-close" aria-label="Close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    var studioDailyPlaying = false;
+    var studioLibPlaying = false;
+    var studioLibTrack = '01. Morning Clarity Session (09:20)';
+
+    function selectShowcaseApp(btn, appKey) {
+      var tabs = btn.parentElement.querySelectorAll('.suite-tab');
+      for (var i = 0; i < tabs.length; i++) tabs[i].classList.remove('active');
+      btn.classList.add('active');
+      var panels = document.querySelectorAll('.showcase-panel');
+      for (var j = 0; j < panels.length; j++) panels[j].style.display = 'none';
+      var activePanel = document.getElementById('showcase-' + appKey);
+      if (activePanel) activePanel.style.display = 'block';
+    }
+
+    function toggleStudioDailyAudio() {
+      studioDailyPlaying = !studioDailyPlaying;
+      document.getElementById('studio-daily-btn').innerHTML = studioDailyPlaying ? '&#10074;&#10074;' : '&#9654;';
+      document.getElementById('studio-daily-label').textContent = studioDailyPlaying
+        ? 'Playing: Morning Calm...'
+        : 'Play Guided Audio (04:30)';
+      document.getElementById('studio-daily-progress').style.width = studioDailyPlaying ? '68%' : '28%';
+    }
+
+    function toggleStudioCheck(row) {
+      var box = row.querySelector('.app-checkbox');
+      if (!box) return;
+      var checked = box.classList.toggle('checked');
+      box.innerHTML = checked ? '&#10003;' : '';
+    }
+
+    function selectStudioCard(btn, title, promptText) {
+      var cards = btn.parentElement.querySelectorAll('.mini-deck-card');
+      for (var i = 0; i < cards.length; i++) cards[i].classList.remove('active');
+      btn.classList.add('active');
+      document.getElementById('studio-card-title').textContent = title;
+      document.getElementById('studio-card-prompt').textContent = promptText;
+    }
+
+    function selectAudioTrack(btn, trackLabel) {
+      var tracks = btn.parentElement.querySelectorAll('.audio-track-btn');
+      for (var i = 0; i < tracks.length; i++) tracks[i].classList.remove('active');
+      btn.classList.add('active');
+      studioLibTrack = trackLabel;
+      document.getElementById('studio-lib-label').textContent = studioLibPlaying ? 'Playing: ' + studioLibTrack : studioLibTrack;
+    }
+
+    function toggleStudioLibAudio() {
+      studioLibPlaying = !studioLibPlaying;
+      document.getElementById('studio-lib-btn').innerHTML = studioLibPlaying ? '&#10074;&#10074;' : '&#9654;';
+      document.getElementById('studio-lib-label').textContent = studioLibPlaying
+        ? 'Playing: ' + studioLibTrack
+        : studioLibTrack;
+      document.getElementById('studio-lib-progress').style.width = studioLibPlaying ? '62%' : '24%';
+    }
+
+    function toggleFaq(btn) {
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      var icon = btn.querySelector('.faq-icon');
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if (panel) panel.style.display = expanded ? 'none' : 'block';
+      if (icon) icon.textContent = expanded ? '+' : '−';
+    }
+
+    function openLegalModal(type) {
+      var titleEl = document.getElementById('modal-title');
+      var bodyEl = document.getElementById('modal-body');
+      if (type === 'terms') {
+        titleEl.textContent = 'Terms of Service';
+        bodyEl.innerHTML =
+          '<p>By purchasing or accessing software applications published by MindfulLoop Studio (operated by Ghost Solutions), including Daily Insight App, DeepNote App, The Card App, and Personal Growth Audio Library, you receive a personal, non-transferable license for individual use.</p>' +
+          '<p>All applications are delivered digitally via web browser and PWA installation. Content is educational and mindfulness-focused and does not constitute medical, legal, or financial advice.</p>';
+      } else if (type === 'privacy') {
+        titleEl.textContent = 'Privacy Policy';
+        bodyEl.innerHTML =
+          '<p>MindfulLoop Studio by Ghost Solutions collects only the email and account information required to provision your software login and provide customer support.</p>' +
+          '<p>Payments are processed securely via Stripe. We never sell or rent customer data. Contact support.prosperitycode@gmail.com for privacy or data deletion requests.</p>';
+      } else {
+        titleEl.textContent = 'Refund & Cancellation Policy';
+        bodyEl.innerHTML =
+          '<p>All software purchases from MindfulLoop Studio (by Ghost Solutions) include a 30-day satisfaction refund policy from the date of purchase.</p>' +
+          '<p>Monthly subscriptions (The Card App at $54.00 USD/month) automatically renew monthly and can be canceled anytime prior to your next billing date with zero penalty. Contact support.prosperitycode@gmail.com with your purchase email.</p>';
+      }
+      document.getElementById('info-modal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('info-modal').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    function submitContactForm(e) {
+      e.preventDefault();
+      var name = document.getElementById('contact-name').value.trim();
+      var email = document.getElementById('contact-email').value.trim();
+      var topic = document.getElementById('contact-topic').value;
+      var msg = document.getElementById('contact-message').value.trim();
+      var errEl = document.getElementById('contact-error');
+
+      if (!name) {
+        errEl.textContent = 'Please enter your name.';
+        errEl.style.display = 'block';
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        errEl.textContent = 'Please enter a valid email address.';
+        errEl.style.display = 'block';
+        return;
+      }
+      if (!msg) {
+        errEl.textContent = 'Please enter a short message describing how we can help.';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      errEl.style.display = 'none';
+      var mailtoHref =
+        'mailto:support.prosperitycode@gmail.com?subject=' +
+        encodeURIComponent('[MindfulLoop Studio] ' + topic) +
+        '&body=' +
+        encodeURIComponent('Name: ' + name + '\nPurchase Email: ' + email + '\n\nMessage:\n' + msg);
+
+      document.getElementById('contact-mailto-link').setAttribute('href', mailtoHref);
+      document.getElementById('studio-contact-form').style.display = 'none';
+      document.getElementById('contact-success').style.display = 'block';
+    }
+
+    function resetContactForm() {
+      document.getElementById('studio-contact-form').reset();
+      document.getElementById('contact-success').style.display = 'none';
+      document.getElementById('studio-contact-form').style.display = 'flex';
+    }
+  </script>
+</body>
+</html>
