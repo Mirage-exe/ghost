@@ -469,44 +469,69 @@
       gap: 22px;
       box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
     }
+    .app-card-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .app-cover-thumb {
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .app-cover-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .app-card-head-info {
+      min-width: 0;
+      flex: 1;
+    }
     .app-meta-line {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      font-size: 12.5px;
+      gap: 6px;
+      font-size: 12px;
       color: var(--text-muted);
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
     .app-card-title {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 800;
       color: var(--text);
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       letter-spacing: -0.015em;
+      line-height: 1.2;
     }
     .app-card-desc {
       font-size: 14.5px;
       color: var(--text-muted);
       line-height: 1.6;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
     .app-price-row {
       display: flex;
       align-items: baseline;
-      gap: 8px;
-      margin-bottom: 4px;
+      gap: 6px;
     }
     .app-price {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 34px;
+      font-size: 28px;
       font-weight: 800;
       color: var(--text);
       letter-spacing: -0.025em;
       font-variant-numeric: tabular-nums;
+      line-height: 1.1;
     }
     .app-price-suffix {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--text-muted);
     }
@@ -792,6 +817,12 @@
       .catalog-grid, .feat-grid, .pricing-split { grid-template-columns: 1fr; }
       .section { padding: 48px 0; }
     }
+    @media (max-width: 520px) {
+      .app-card-top { gap: 14px; }
+      .app-cover-thumb { width: 88px; height: 88px; }
+      .app-card-title { font-size: 18px; }
+      .app-price { font-size: 24px; }
+    }
   </style>
 </head>
 <body>
@@ -974,99 +1005,115 @@
           </p>
         </div>
         <div class="catalog-grid">
-
+          
           <article class="app-card" id="app-daily">
             <div>
-              <div class="app-meta-line">
-                <span style="color:#9A6B2F;font-weight:700;">Mindfulness Audio &amp; Reading</span>
-                <span aria-hidden="true">·</span>
-                <span>One-time license</span>
+              <div class="app-card-top">
+                <div class="app-cover-thumb" style="background:#FBF7F0;">
+                  <img src="daily-insight-app.png" alt="Daily Insight App application cover" referrerPolicy="no-referrer" loading="lazy" />
+                </div>
+                <div class="app-card-head-info">
+                  <div class="app-meta-line">
+                    <span style="color:#9A6B2F;font-weight:700;">Mindfulness Audio & Reading</span>
+                    <span aria-hidden="true">·</span>
+                    <span>One-time license</span>
+                  </div>
+                  <h3 class="app-card-title">Daily Insight App</h3>
+                  <div class="app-price-row">
+                    <span class="app-price">$27.00</span>
+                    <span class="app-price-suffix">USD</span>
+                  </div>
+                </div>
               </div>
-              <h3 class="app-card-title">Daily Insight App</h3>
               <p class="app-card-desc">A calm 5-minute daily web and mobile app combining concise morning readings with an integrated focus audio player.</p>
-              <div class="app-price-row">
-                <span class="app-price">$27.00</span>
-                <span class="app-price-suffix">USD</span>
-              </div>
               <p class="app-billing-line">Single one-time payment · Lifetime app access</p>
               <ul class="app-highlights">
-                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Daily curated 3-to-5 minute focus readings</span></li>
-                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Built-in calm breathing and ambient audio player</span></li>
-                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>iOS and Android home-screen PWA installation</span></li>
+                <li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Daily curated 3-to-5 minute focus readings</span></li><li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>Built-in calm breathing and ambient audio player</span></li><li><span class="check-mark" style="color:#9A6B2F;" aria-hidden="true">&#10003;</span><span>iOS and Android home-screen PWA installation</span></li>
               </ul>
             </div>
             <a href="https://buy.stripe.com/28E9ASaDvfbneEneWD7wA00" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get Daily Insight App — $27</a>
           </article>
-
           <article class="app-card" id="app-deepnote">
             <div>
-              <div class="app-meta-line">
-                <span style="color:#1E40AF;font-weight:700;">Guided Journaling Workspace</span>
-                <span aria-hidden="true">·</span>
-                <span>One-time license</span>
+              <div class="app-card-top">
+                <div class="app-cover-thumb" style="background:#EFF6FF;">
+                  <img src="deepnote-app.png" alt="DeepNote App application cover" referrerPolicy="no-referrer" loading="lazy" />
+                </div>
+                <div class="app-card-head-info">
+                  <div class="app-meta-line">
+                    <span style="color:#1E40AF;font-weight:700;">Guided Journaling Workspace</span>
+                    <span aria-hidden="true">·</span>
+                    <span>One-time license</span>
+                  </div>
+                  <h3 class="app-card-title">DeepNote App</h3>
+                  <div class="app-price-row">
+                    <span class="app-price">$67.00</span>
+                    <span class="app-price-suffix">USD</span>
+                  </div>
+                </div>
               </div>
-              <h3 class="app-card-title">DeepNote App</h3>
               <p class="app-card-desc">Structured 7-day reflection workspace featuring guided morning check-ins, priority blocks, and distraction-free soundscapes.</p>
-              <div class="app-price-row">
-                <span class="app-price">$67.00</span>
-                <span class="app-price-suffix">USD</span>
-              </div>
               <p class="app-billing-line">Single one-time payment · Zero recurring fees</p>
               <ul class="app-highlights">
-                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>7-day structured morning and evening prompts</span></li>
-                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Interactive priority checklist and quick-entry journal</span></li>
-                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Downloadable companion reflection worksheets</span></li>
+                <li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>7-day structured morning and evening prompts</span></li><li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Interactive priority checklist and quick-entry journal</span></li><li><span class="check-mark" style="color:#1E40AF;" aria-hidden="true">&#10003;</span><span>Downloadable companion reflection worksheets</span></li>
               </ul>
             </div>
             <a href="https://buy.stripe.com/5kQ9AS8vn5AN53N15N7wA03" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get DeepNote App — $67</a>
           </article>
-
           <article class="app-card" id="app-card">
             <div>
-              <div class="app-meta-line">
-                <span style="color:#6D28D9;font-weight:700;">Daily 3-Card Reflection App</span>
-                <span aria-hidden="true">·</span>
-                <span>Monthly subscription</span>
+              <div class="app-card-top">
+                <div class="app-cover-thumb" style="background:#F5F3FF;">
+                  <img src="the-card-app.png" alt="The Card App application cover" referrerPolicy="no-referrer" loading="lazy" />
+                </div>
+                <div class="app-card-head-info">
+                  <div class="app-meta-line">
+                    <span style="color:#6D28D9;font-weight:700;">Daily 3-Card Reflection App</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Monthly subscription</span>
+                  </div>
+                  <h3 class="app-card-title">The Card App</h3>
+                  <div class="app-price-row">
+                    <span class="app-price">$54.00</span>
+                    <span class="app-price-suffix">USD / month</span>
+                  </div>
+                </div>
               </div>
-              <h3 class="app-card-title">The Card App</h3>
               <p class="app-card-desc">Private subscription web app delivering three interactive daily prompt cards for focus, perspective, and evening clarity.</p>
-              <div class="app-price-row">
-                <span class="app-price">$54.00</span>
-                <span class="app-price-suffix">USD / month</span>
-              </div>
               <p class="app-billing-line">Automatically renews monthly · Cancel anytime</p>
               <ul class="app-highlights">
-                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Daily 3-card interactive Focus, Shift &amp; Action draw</span></li>
-                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>New themed mindfulness prompt decks added monthly</span></li>
-                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Cancel anytime in 1 click or via support email</span></li>
+                <li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Daily 3-card interactive Focus, Shift & Action draw</span></li><li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>New themed mindfulness prompt decks added monthly</span></li><li><span class="check-mark" style="color:#6D28D9;" aria-hidden="true">&#10003;</span><span>Cancel anytime in 1 click or via support email</span></li>
               </ul>
             </div>
             <a href="https://buy.stripe.com/bJe28q6nfaV79k329R7wA02" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Start The Card App — $54/mo</a>
           </article>
-
           <article class="app-card" id="app-audio">
             <div>
-              <div class="app-meta-line">
-                <span style="color:#0F766E;font-weight:700;">Audio Suite &amp; Future Updates</span>
-                <span aria-hidden="true">·</span>
-                <span>One-time license</span>
+              <div class="app-card-top">
+                <div class="app-cover-thumb" style="background:#F0FDFA;">
+                  <img src="personal-growth-audio-library.jpg" alt="Personal Growth Audio Library application cover" referrerPolicy="no-referrer" loading="lazy" />
+                </div>
+                <div class="app-card-head-info">
+                  <div class="app-meta-line">
+                    <span style="color:#0F766E;font-weight:700;">Audio Suite & Future Updates</span>
+                    <span aria-hidden="true">·</span>
+                    <span>One-time license</span>
+                  </div>
+                  <h3 class="app-card-title">Personal Growth Audio Library</h3>
+                  <div class="app-price-row">
+                    <span class="app-price">$94.00</span>
+                    <span class="app-price-suffix">USD</span>
+                  </div>
+                </div>
               </div>
-              <h3 class="app-card-title">Personal Growth Audio Library</h3>
               <p class="app-card-desc">Complete digital audio collection featuring guided focus tracks, structured habit routines, and automatic future audio releases.</p>
-              <div class="app-price-row">
-                <span class="app-price">$94.00</span>
-                <span class="app-price-suffix">USD</span>
-              </div>
               <p class="app-billing-line">Single one-time payment · Lifetime library updates</p>
               <ul class="app-highlights">
-                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Full cross-device audio library streaming portal</span></li>
-                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Every future audio module added at zero extra cost</span></li>
-                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Instant electronic login delivered by email</span></li>
+                <li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Full cross-device audio library streaming portal</span></li><li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Every future audio module added at zero extra cost</span></li><li><span class="check-mark" style="color:#0F766E;" aria-hidden="true">&#10003;</span><span>Instant electronic login delivered by email</span></li>
               </ul>
             </div>
             <a href="https://buy.stripe.com/28E28qbHz2oBcwf9Cj7wA04" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Get Audio Library — $94</a>
           </article>
-
         </div>
       </div>
     </section>
@@ -1150,11 +1197,11 @@
               </div>
               <div class="spec-row">
                 <span class="spec-label">Support Email</span>
-                <span class="spec-value">support.prosperitycode@gmail.com</span>
+                <span class="spec-value">support.ghosttec@gmail.com</span>
               </div>
             </div>
             <p class="billing-note">
-              <strong>Billing Notice:</strong> All transactions are processed securely through Stripe. For invoice copies, subscription cancellations, or 30-day refund requests, write to <a href="mailto:support.prosperitycode@gmail.com" style="color:var(--accent);font-weight:600;text-decoration:underline;">support.prosperitycode@gmail.com</a>.
+              <strong>Billing Notice:</strong> All transactions are processed securely through Stripe. For invoice copies, subscription cancellations, or 30-day refund requests, write to <a href="mailto:support.ghosttec@gmail.com" style="color:var(--accent);font-weight:600;text-decoration:underline;">support.ghosttec@gmail.com</a>.
             </p>
           </div>
 
@@ -1193,9 +1240,9 @@
 
               <div id="contact-success" class="form-success" role="status">
                 <p><strong>Support ticket prepared.</strong></p>
-                <p style="margin-top:6px;">Click below to open your email client directly addressed to <strong>support.prosperitycode@gmail.com</strong> with your details pre-filled:</p>
+                <p style="margin-top:6px;">Click below to open your email client directly addressed to <strong>support.ghosttec@gmail.com</strong> with your details pre-filled:</p>
                 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
-                  <a id="contact-mailto-link" href="mailto:support.prosperitycode@gmail.com" class="btn-primary">Open Email Client</a>
+                  <a id="contact-mailto-link" href="mailto:support.ghosttec@gmail.com" class="btn-primary">Open Email Client</a>
                   <button type="button" class="btn-link" onclick="resetContactForm()">Send another message</button>
                 </div>
               </div>
@@ -1245,7 +1292,7 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel" style="display:none;">
-              <p>Every software purchase is backed by a 30-day satisfaction refund guarantee, and monthly subscriptions can be canceled anytime with zero penalties. Email support.prosperitycode@gmail.com with your purchase email for prompt assistance.</p>
+              <p>Every software purchase is backed by a 30-day satisfaction refund guarantee, and monthly subscriptions can be canceled anytime with zero penalties. Email support.ghosttec@gmail.com with your purchase email for prompt assistance.</p>
             </div>
           </div>
         </div>
@@ -1261,11 +1308,11 @@
           <button type="button" onclick="openLegalModal('terms')">Terms of Service</button>
           <button type="button" onclick="openLegalModal('privacy')">Privacy Policy</button>
           <button type="button" onclick="openLegalModal('refund')">Refund &amp; Cancellation Policy</button>
-          <a href="mailto:support.prosperitycode@gmail.com">Support</a>
+          <a href="mailto:support.ghosttec@gmail.com">Support</a>
         </div>
       </div>
       <p class="footer-bottom">
-        &copy; 2026 MindfulLoop Studio by Ghost Solutions. Digital web &amp; mobile application software. Customer support: support.prosperitycode@gmail.com.
+        &copy; 2026 MindfulLoop Studio by Ghost Solutions. Digital web &amp; mobile application software. Customer support: support.ghosttec@gmail.com.
       </p>
     </div>
   </footer>
@@ -1357,13 +1404,28 @@
         titleEl.textContent = 'Privacy Policy';
         bodyEl.innerHTML =
           '<p>MindfulLoop Studio by Ghost Solutions collects only the email and account information required to provision your software login and provide customer support.</p>' +
-          '<p>Payments are processed securely via Stripe. We never sell or rent customer data. Contact support.prosperitycode@gmail.com for privacy or data deletion requests.</p>';
+          '<p>Payments are processed securely via Stripe. We never sell or rent customer data. Contact support.ghosttec@gmail.com for privacy or data deletion requests.</p>';
       } else {
         titleEl.textContent = 'Refund & Cancellation Policy';
         bodyEl.innerHTML =
           '<p>All software purchases from MindfulLoop Studio (by Ghost Solutions) include a 30-day satisfaction refund policy from the date of purchase.</p>' +
-          '<p>Monthly subscriptions (The Card App at $54.00 USD/month) automatically renew monthly and can be canceled anytime prior to your next billing date with zero penalty. Contact support.prosperitycode@gmail.com with your purchase email.</p>';
+          '<p>Monthly subscriptions (The Card App at $54.00 USD/month) automatically renew monthly and can be canceled anytime prior to your next billing date with zero penalty. Contact support.ghosttec@gmail.com with your purchase email.</p>';
       }
+      document.getElementById('info-modal').classList.add('open');
+    }
+
+    function openAudioAccessModal() {
+      var titleEl = document.getElementById('modal-title');
+      var bodyEl = document.getElementById('modal-body');
+      titleEl.textContent = 'Personal Growth Audio Library ($94.00)';
+      bodyEl.innerHTML =
+        '<div class="modal-summary-box">' +
+          '<strong>License:</strong> $94.00 USD one-time software &amp; audio library access<br>' +
+          '<strong>Delivery:</strong> Instant portal credentials via email (iOS, Android &amp; Desktop)<br>' +
+          '<strong>Updates:</strong> Lifetime future audio library additions included' +
+        '</div>' +
+        '<p>To request enrollment or ask about Personal Growth Audio Library licensing, contact our team directly at <strong>support.ghosttec@gmail.com</strong>.</p>' +
+        '<div style="margin-top:16px;"><a href="mailto:support.ghosttec@gmail.com?subject=Personal%20Growth%20Audio%20Library%20(%2494)" class="btn-primary">Email Support</a></div>';
       document.getElementById('info-modal').classList.add('open');
     }
 
@@ -1401,7 +1463,7 @@
 
       errEl.style.display = 'none';
       var mailtoHref =
-        'mailto:support.prosperitycode@gmail.com?subject=' +
+        'mailto:support.ghosttec@gmail.com?subject=' +
         encodeURIComponent('[MindfulLoop Studio] ' + topic) +
         '&body=' +
         encodeURIComponent('Name: ' + name + '\nPurchase Email: ' + email + '\n\nMessage:\n' + msg);
